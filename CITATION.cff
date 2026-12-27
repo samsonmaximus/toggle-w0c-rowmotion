@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint."
+title: "Toggling in w0(c) root order is conjugate to rowmotion: resolution of AIM Conjecture 3.2 and Thomas's conjecture"
+type: article
+authors:
+  - family-names: Fraser
+    given-names: Samson
+    email: samsonmfraser@gmail.com
+    orcid: "https://orcid.org/0009-0004-7671-9756"
+license: CC-BY-4.0
+version: "1.3"
+date-released: 2026-12-27
+keywords:
+  - AIM Conjecture 3.2
+  - Thomas conjecture
+  - rowmotion
+  - toggles
+  - birational rowmotion
+  - Kreweras complement
+  - Coxeter groups
+  - root posets
+doi: 10.5281/zenodo.23602944
+url: "https://doi.org/10.5281/zenodo.23602944"
+repository-code: "https://github.com/samsonmaximus/toggle-w0c-rowmotion"
